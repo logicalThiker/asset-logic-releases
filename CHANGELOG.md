@@ -1,3 +1,7 @@
+## v1.8.18 (Windows server)
+
+1.8.18 (agent 0.5.51, migration 0202): Threat alerts - 'Review threats' on a computer's page now opens only that computer's alerts (with Show all alerts), and the search box searches every alert, not just the newest 200 shown, including by the computer's current name. Kaspersky - alerts no longer show the threat name in quotes, and the extra nameless alert for the file that contains a threat is no longer raised (resolve any already raised by hand); with agent 0.5.51 the detection time is read correctly and Remove threats scans the file a threat was found in (also inside browser cache files). Names already stored are cleaned on update.
+
 ## v1.8.17 (Windows server)
 
 1.8.17 (agent 0.5.50, no migration): Vulnerable apps that winget can't update now get a real fix. An old, renamed product - Adobe Reader 9, X, XI or DC - is planned as 'Replace with the current Adobe Acrobat Reader': the current Reader is installed for everyone and the old one removed once the new one is in place; fixes planned by hand earlier are upgraded when planned again, and automatic fixing runs it for High and Critical. The device page's Patches tab has a new 'Fixes for vulnerable software' section listing each vulnerable app's fix and status, with Run fix and Plan fixes for this computer. Java is not replaced automatically (licence and version dependencies).
