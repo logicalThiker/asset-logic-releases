@@ -1,3 +1,7 @@
+## v1.8.17 (Windows server)
+
+1.8.17 (agent 0.5.50, no migration): Vulnerable apps that winget can't update now get a real fix. An old, renamed product - Adobe Reader 9, X, XI or DC - is planned as 'Replace with the current Adobe Acrobat Reader': the current Reader is installed for everyone and the old one removed once the new one is in place; fixes planned by hand earlier are upgraded when planned again, and automatic fixing runs it for High and Critical. The device page's Patches tab has a new 'Fixes for vulnerable software' section listing each vulnerable app's fix and status, with Run fix and Plan fixes for this computer. Java is not replaced automatically (licence and version dependencies).
+
 ## v1.8.16 (Windows server)
 
 1.8.16 (agent 0.5.50, migration 0201): Software lists in Application Control - make named allow lists (people can start only the listed apps; the agent stops everything else they open) and block lists (the listed apps are stopped) from the apps installed across your locations, and apply a list to chosen locations or all of them in Audit or Enforce; editing a list updates every location using it. Whatever a list says, Windows, background services and system processes, drivers and the programs that come with them, runtimes, security software and the Asset-Logic agent are never stopped. Allow lists need agent 0.5.50 (computers get them once their agent has updated). HP and printer/scanner makers' tools are protected too. Start with Audit.
