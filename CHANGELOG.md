@@ -1,3 +1,7 @@
+## v1.8.20 (Windows server)
+
+1.8.20 (agent 0.5.54, migration 0225): Backup storage on a NAS can now sign in with a user name and password (Backup > Storage, Second copy, and a policy's LAN cache) instead of the server's or computers' own Windows account; the password is kept encrypted. The console shows the new Asset-Logic logo (tab icon, menu bar, sign-in page) when no organization logo is set.
+
 ## v1.8.19 (Windows server)
 
 1.8.19 (agent 0.5.53, migrations 0203-0224): New Backup module (menu Backup; licence module endpoint-backup) - scheduled, incremental, encrypted backup of Windows, Mac and Linux computers to your own NAS/folder, S3 or Azure storage; policies for the whole organization or per location; restore to the same or another computer, download, self-service restore; locked (immutable) storage, recycle bin, second copy, LAN cache; suspicious-change (ransomware) alerts, malware scan and clean-point restore; automatic restore tests; Windows system images with bare-metal recovery (bin\\alrecover.exe, tools\\make-recovery-media.ps1); Microsoft 365 backup (mail, OneDrive, SharePoint, Teams files and chats/channel messages, Entra ID); search and legal hold; personal data scan (Aadhaar, PAN, cards and more, for DPDP) with review; erase from backups with a lasting record; reports. Nothing is backed up until storage and a policy are set under Backup.

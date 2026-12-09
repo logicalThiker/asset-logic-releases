@@ -1,16 +1,16 @@
 {
-  "version": "1.4.9",
-  "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
-  "windows_native": {
-    "version": "1.8.19",
-    "url": "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.19/asset-logic-server-setup-1.8.19.exe",
-    "sha256": "976cb21a3a9757e0db14c2b1a718a82799500eaacb493445e660aa3da826f1d6",
-    "size": 287186022,
-    "signature": "Lwln4xZOCTLUMk2gqVyGnQJu45y1vjhfdau4AbcJQ9rup8mbU5qr+Xa6c9knC2ltNv0AeyqdzQ9dl5+kp1wHBQ==",
-    "expires_at": "2027-02-07T06:25:24Z",
-    "freshness_signature": "Qx++GzPlZYet7hIvmTxUNRS2r4rLt8hRRbnPLZD8Zqv1R+iqNnk22H5UbkTR9FHXvj8BRDW5RHJjel5KLkkxDQ==",
-    "rollout_percent": 100,
-    "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
-    "published_at": "2026-12-09T06:25:25Z"
-  }
+    "version":  "1.4.9",
+    "release_notes_url":  "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
+    "windows_native":  {
+                           "version":  "1.8.20",
+                           "url":  "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.20/asset-logic-server-setup-1.8.20.exe",
+                           "sha256":  "d6276f774ef3ac7982788fe30383bdedd9b68cbecf12dc5ee7c8692f2affa576",
+                           "size":  289768575,
+                           "signature":  "7hIZ0CWm8gvQ1kaPdI7uf7HgBphtP7WssqZQrYfcxi7Rf//YFs4Mb2a7KotuCkogF3f8y08zKMxt7dj6cHqgBg==",
+                           "expires_at":  "2027-02-07T08:52:03Z",
+                           "freshness_signature":  "Mnpfq1TWExhJ/MlgEduWG60ZI+vstw8NqbxYaDJ1Q4rra2oGBsO8SNSHMdObi96EqzQu3toCaRisvq+yIzEQAQ==",
+                           "rollout_percent":  100,
+                           "release_notes_url":  "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
+                           "published_at":  "2026-12-09T08:52:04Z"
+                       }
 }
