@@ -1,3 +1,7 @@
+## v1.8.21 (Windows server)
+
+1.8.21 (agent 0.5.55, migration 0226): A backup policy can now be given to one computer (Backup > Policies > Add a policy for one computer); it wins over the location's and the organization's policy. A backup cut short by a restart or shutdown now carries on where it stopped instead of reading every file again. On Windows the person at the computer sees a tray icon with the backup's progress while it runs, and a Backup section in the Software Portal; the policy setting Show backup progress on the computer (on by default) turns it off.
+
 ## v1.8.20 (Windows server)
 
 1.8.20 (agent 0.5.54, migration 0225): Backup storage on a NAS can now sign in with a user name and password (Backup > Storage, Second copy, and a policy's LAN cache) instead of the server's or computers' own Windows account; the password is kept encrypted. The console shows the new Asset-Logic logo (tab icon, menu bar, sign-in page) when no organization logo is set.
