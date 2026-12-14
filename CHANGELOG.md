@@ -1,3 +1,7 @@
+## v1.8.23 (Windows server)
+
+1.8.23 (agent 0.5.57, no migration): Backup no longer reports errors for Windows' own folders when a policy backs up a whole drive (for example D:\): System Volume Information, the Recycle Bin, Config.Msi, Recovery and the page, hibernation and swap files are skipped, so those backups finish as Completed instead of Partial.
+
 ## v1.8.22 (Windows server)
 
 1.8.22 (agent 0.5.56, migrations 0227-0242): New Data Loss Prevention module (licence module data-loss-prevention): watch, warn or block sensitive data leaving computers by USB drives, CD/DVD, phones, cloud folders, printers and the clipboard, uploads and pasting in Chrome and Edge, email in Outlook (add-in) and files shared outside Microsoft 365; sent mail checked after sending (also shared mailboxes); text in pictures and scanned PDFs read; protected documents recognised by their wording; data at rest map with vault, delete or tell the person; incidents and DPDP breach records; evidence reports. A DLP or backup policy can now apply to the whole organization or to any mix of chosen locations and computers (existing backup policies are carried over unchanged - check Backup > Policies). The agent service restarts itself after a crash.
