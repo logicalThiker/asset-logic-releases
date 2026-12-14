@@ -1,16 +1,16 @@
 {
-    "version":  "1.4.9",
-    "release_notes_url":  "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
-    "windows_native":  {
-                           "version":  "1.8.21",
-                           "url":  "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.21/asset-logic-server-setup-1.8.21.exe",
-                           "sha256":  "384664ccfe585568730d323198967a45c999fe8605063140899dc35a895130a6",
-                           "size":  289887471,
-                           "signature":  "svgR2MSGJaJVggBW/g7WdJYLF9aLxNOQq2GFQfktx05w7fDxBEvW/sgyb/x10qBc9EF42mP3PT0FRUh4oOl0AQ==",
-                           "expires_at":  "2027-02-07T10:36:00Z",
-                           "freshness_signature":  "zNnwwEw/vKi2pOQjAKFEI1akK4xvcoXHbgskpdF4mZt7PhK3TCQczDdV5hcbP7W5aN9XD9rjUWMmUjinmx5VCg==",
-                           "rollout_percent":  100,
-                           "release_notes_url":  "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
-                           "published_at":  "2026-12-09T10:36:01Z"
-                       }
+  "version": "1.4.9",
+  "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
+  "windows_native": {
+    "version": "1.8.22",
+    "url": "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.22/asset-logic-server-setup-1.8.22.exe",
+    "sha256": "d29ba2291a2565ce27c96f3c254b345760097d8dfa80407c5ecb00772b0781f5",
+    "size": 292373589,
+    "signature": "Gjwreso+pdTd1bXAV+waa2fdN3VXmgojtMQksB+gZE5JQH1nyTAD5tBBOaMWf4Kr8AA041m7yYM4IZ5ZbYVnDg==",
+    "expires_at": "2027-02-12T09:17:54Z",
+    "freshness_signature": "o6c8fIn6MzhAi+OU5RM5SpiKNTd3k/h9xWasFIKhd3kBZntIy6rsLdeUdTJd9L8pD6qKeSWbxq0kFG6IL5zjBA==",
+    "rollout_percent": 100,
+    "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
+    "published_at": "2026-12-14T09:17:55Z"
+  }
 }

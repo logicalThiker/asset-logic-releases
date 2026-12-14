@@ -1,3 +1,7 @@
+## v1.8.22 (Windows server)
+
+1.8.22 (agent 0.5.56, migrations 0227-0242): New Data Loss Prevention module (licence module data-loss-prevention): watch, warn or block sensitive data leaving computers by USB drives, CD/DVD, phones, cloud folders, printers and the clipboard, uploads and pasting in Chrome and Edge, email in Outlook (add-in) and files shared outside Microsoft 365; sent mail checked after sending (also shared mailboxes); text in pictures and scanned PDFs read; protected documents recognised by their wording; data at rest map with vault, delete or tell the person; incidents and DPDP breach records; evidence reports. A DLP or backup policy can now apply to the whole organization or to any mix of chosen locations and computers (existing backup policies are carried over unchanged - check Backup > Policies). The agent service restarts itself after a crash.
+
 ## v1.8.21 (Windows server)
 
 1.8.21 (agent 0.5.55, migration 0226): A backup policy can now be given to one computer (Backup > Policies > Add a policy for one computer); it wins over the location's and the organization's policy. A backup cut short by a restart or shutdown now carries on where it stopped instead of reading every file again. On Windows the person at the computer sees a tray icon with the backup's progress while it runs, and a Backup section in the Software Portal; the policy setting Show backup progress on the computer (on by default) turns it off.
