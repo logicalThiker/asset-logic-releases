@@ -1,3 +1,7 @@
+## v1.8.24 (Windows server)
+
+1.8.24 (agent 0.5.59, no migration): The Windows agent now shows its publisher, product name, description, version and icon in File Properties, so security products and IT staff can identify it. Backup - a file the computer can't open (in use, or access denied) is now listed under Not backed up and the rest of the computer is still backed up; before, one such file made the whole backup fail with 0 files. Back up now no longer stays greyed out on Requested after a failed backup. Clean restore is renamed Recover from ransomware or a virus, with a line explaining when to use it.
+
 ## v1.8.23 (Windows server)
 
 1.8.23 (agent 0.5.57, no migration): Backup no longer reports errors for Windows' own folders when a policy backs up a whole drive (for example D:\): System Volume Information, the Recycle Bin, Config.Msi, Recovery and the page, hibernation and swap files are skipped, so those backups finish as Completed instead of Partial.
