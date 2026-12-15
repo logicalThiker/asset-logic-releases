@@ -1,3 +1,7 @@
+## v1.8.25 (Windows server)
+
+1.8.25 (server only, agent stays 0.5.59, no migration): Backup - Browse and restore no longer shows an error page (Cannot read properties of null) when it opens; you can again pick the drives, folders and files to restore. When the backup storage is full, refuses access or can't be reached, the computer and the console now say so in plain words (for example: the backup storage is full - free space on it, or choose other storage under Backup > Storage) instead of server answered 500 with a reference.
+
 ## v1.8.24 (Windows server)
 
 1.8.24 (agent 0.5.59, no migration): The Windows agent now shows its publisher, product name, description, version and icon in File Properties, so security products and IT staff can identify it. Backup - a file the computer can't open (in use, or access denied) is now listed under Not backed up and the rest of the computer is still backed up; before, one such file made the whole backup fail with 0 files. Back up now no longer stays greyed out on Requested after a failed backup. Clean restore is renamed Recover from ransomware or a virus, with a line explaining when to use it.
