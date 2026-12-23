@@ -1,3 +1,7 @@
+## v1.8.26 (Windows server)
+
+1.8.26 (agent 0.5.60, migrations 0243-0246): Network discovery now identifies printers, cameras, switches, access points, firewalls, UPS, NAS and other devices - by SNMP model, web page title, NetBIOS name and open ports - and shows Device and Type columns with type filters; devices on another subnet say MAC not visible instead of unknown MAC. DLP: classification levels with per-level actions, file labels, exact data match lists, and database discovery (SQL Server, MySQL, PostgreSQL) that shows which table, column and row holds personal data, with a row viewer and CSV export. Two-factor sign-in now says why a code was refused (wrong code, already used, phone clock off by N minutes) and no longer refuses every code after a clock jump.
+
 ## v1.8.25 (Windows server)
 
 1.8.25 (server only, agent stays 0.5.59, no migration): Backup - Browse and restore no longer shows an error page (Cannot read properties of null) when it opens; you can again pick the drives, folders and files to restore. When the backup storage is full, refuses access or can't be reached, the computer and the console now say so in plain words (for example: the backup storage is full - free space on it, or choose other storage under Backup > Storage) instead of server answered 500 with a reference.
