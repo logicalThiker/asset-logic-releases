@@ -1,3 +1,7 @@
+## v1.8.28 (Windows server)
+
+1.8.28 (agent 0.5.61, migration 0248): Devices found by Device Discovery can be added to the Asset Register - an Add to register button on each row, or tick several and Add selected to register. A register entry with the same serial number, MAC address or name is linked instead of added twice. Automatic adding is a setting per location (Watch this network) and is OFF by default; Don't add keeps a device out. The agent now reads the serial number of printers, switches and routers over SNMP, and the asset page shows the device's network details. Fixes 1.8.27: saving a Scan or Port scan schedule always failed - it now only needs a scanning computer.
+
 ## v1.8.27 (Windows server)
 
 1.8.27 (agent stays 0.5.60, migration 0247): Device Discovery is now its own page (menu Device Discovery): Scanning computers - add and remove the computers that scan each location's networks, one per network range, each showing its IP address, agent version, online state and last scan; scheduled scans run only from them, never from a random computer. Then Scan now, the schedule, network blocks, services and exposures and the devices found (with which computer saw each). SNMP monitoring moved to its own menu, Network devices (SNMP). Devices are also identified from the port scan (printer ports 9100/631, web server names, certificates), so printers show as printers even when an older agent did the discovery. AFTER UPDATING: open Device Discovery and add a scanning computer that stays on, on the network it scans.
