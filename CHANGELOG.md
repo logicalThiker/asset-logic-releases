@@ -1,3 +1,7 @@
+## v1.8.31 (Windows server)
+
+1.8.31 (console only, agent stays 0.5.62, no migration): in the Asset Register whole-organization view the Invoices button always opens every invoice in the organization, whichever location it was uploaded at; uploads there ask which location keeps the invoice, and any invoice can be checked and added at its own location.
+
 ## v1.8.30 (Windows server)
 
 1.8.30 (server and console only, agent stays 0.5.62, no migration): an invoice log - the Invoices panel now opens on all invoices and shows how many were uploaded, when and by whom, and when each was added to inventory, with search, upload-date filters, a list for all locations (Owners and Admins) and a CSV download.
