@@ -1,3 +1,7 @@
+## v1.8.30 (Windows server)
+
+1.8.30 (server and console only, agent stays 0.5.62, no migration): an invoice log - the Invoices panel now opens on all invoices and shows how many were uploaded, when and by whom, and when each was added to inventory, with search, upload-date filters, a list for all locations (Owners and Admins) and a CSV download.
+
 ## v1.8.29 (Windows server)
 
 1.8.29 (agent 0.5.62, migrations 0249-0250): SNMPv3 next to SNMP v1/v2c for monitored network devices and Device Discovery scans (agent 0.5.62 needed). The Asset Register is now one register for the whole organization: an All locations view for Owners and Admins; computers from an invoice link to their PC in any location by themselves; entries follow their PC when it reports from another location; empty fields, serial numbers included, are filled from the agent; a PC (agent) column, agent coverage and Not seen 30+ days; each field shows where it came from; invoices bought for the whole organization are uploaded at one chosen location.
