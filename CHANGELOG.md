@@ -1,3 +1,7 @@
+## v1.8.32 (Windows server)
+
+1.8.32 (server only, agent stays 0.5.62, no migration): duplicate invoices are caught across the whole organization - the same file uploaded at any location is refused with where it already is, the same invoice number from the same vendor added at another location must be confirmed before adding, and serial numbers already in the register at another location are flagged.
+
 ## v1.8.31 (Windows server)
 
 1.8.31 (console only, agent stays 0.5.62, no migration): in the Asset Register whole-organization view the Invoices button always opens every invoice in the organization, whichever location it was uploaded at; uploads there ask which location keeps the invoice, and any invoice can be checked and added at its own location.
