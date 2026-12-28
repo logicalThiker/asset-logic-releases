@@ -1,3 +1,7 @@
+## v1.8.29 (Windows server)
+
+1.8.29 (agent 0.5.62, migrations 0249-0250): SNMPv3 next to SNMP v1/v2c for monitored network devices and Device Discovery scans (agent 0.5.62 needed). The Asset Register is now one register for the whole organization: an All locations view for Owners and Admins; computers from an invoice link to their PC in any location by themselves; entries follow their PC when it reports from another location; empty fields, serial numbers included, are filled from the agent; a PC (agent) column, agent coverage and Not seen 30+ days; each field shows where it came from; invoices bought for the whole organization are uploaded at one chosen location.
+
 ## v1.8.28 (Windows server)
 
 1.8.28 (agent 0.5.61, migration 0248): Devices found by Device Discovery can be added to the Asset Register - an Add to register button on each row, or tick several and Add selected to register. A register entry with the same serial number, MAC address or name is linked instead of added twice. Automatic adding is a setting per location (Watch this network) and is OFF by default; Don't add keeps a device out. The agent now reads the serial number of printers, switches and routers over SNMP, and the asset page shows the device's network details. Fixes 1.8.27: saving a Scan or Port scan schedule always failed - it now only needs a scanning computer.
