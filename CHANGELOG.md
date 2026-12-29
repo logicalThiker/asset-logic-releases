@@ -1,3 +1,7 @@
+## v1.8.33 (Windows server)
+
+1.8.33 (agent 0.5.63, migration 0251): agent watchdog - every Windows PC gets a small SYSTEM task that starts the agent service again if it stops (every 5 minutes, at start-up and after waking from sleep) and tells the server why the agent can't run or connect (stopped, won't start, program removed by security software, can't reach the server), even while the agent itself is down. All devices shows a banner of computers whose agent isn't working, each Windows device page has Agent health with the watchdog's history, admins get an 'agent not running' alert, and 'Reinstall agent program' puts back a removed agent file (checked by its SHA-256). The agent's own restart after an update now waits for the old process and retries the start, instead of a single try that could leave the service stopped.
+
 ## v1.8.32 (Windows server)
 
 1.8.32 (server only, agent stays 0.5.62, no migration): duplicate invoices are caught across the whole organization - the same file uploaded at any location is refused with where it already is, the same invoice number from the same vendor added at another location must be confirmed before adding, and serial numbers already in the register at another location are flagged.
