@@ -1,3 +1,7 @@
+## v1.8.36 (Windows server)
+
+1.8.36 (server only, agent 0.5.64, no migration): an admin can go back to the Classic console template in Settings > Branding (before, an organization that picked another template stayed on it). Removing a custom sidebar colour and 'Use the theme's colours' now save too.
+
 ## v1.8.35 (Windows server)
 
 1.8.35 (agent 0.5.64, migration 0253): console templates - ten ways to arrange the console (Classic stays the default; Technician workspace, Top menu, Rail and section menu, Operations wall (NOC), Friendly and roomy, Compact technician, Manager summary, App launcher, Split operations). An admin picks the organization's in Settings > Branding; each person can pick their own in the profile menu. Agent health: a laptop waking from sleep is no longer reported as 'can't reach the server', a computer leaves the banner as soon as its agent connects again, and the error lists every server address tried (private, public, installed). The console's top bar is solid (page titles no longer show through).
