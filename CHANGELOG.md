@@ -1,3 +1,7 @@
+## v1.8.34 (Windows server)
+
+1.8.34 (server only, agent stays 0.5.63, migration 0252): console redesign - a new sidebar with names (groups open one at a time, collapse to icons), a tiles home page (fleet health, patching, vulnerabilities, threats, devices online, app updates, open tickets, devices by system), 12 colour themes plus your own colours (Settings > Branding, with readability checks), and Light / Dark / Match computer per person. Every page follows the chosen colours and dark mode. Existing servers keep the default Brand Navy look until an admin picks another theme.
+
 ## v1.8.33 (Windows server)
 
 1.8.33 (agent 0.5.63, migration 0251): agent watchdog - every Windows PC gets a small SYSTEM task that starts the agent service again if it stops (every 5 minutes, at start-up and after waking from sleep) and tells the server why the agent can't run or connect (stopped, won't start, program removed by security software, can't reach the server), even while the agent itself is down. All devices shows a banner of computers whose agent isn't working, each Windows device page has Agent health with the watchdog's history, admins get an 'agent not running' alert, and 'Reinstall agent program' puts back a removed agent file (checked by its SHA-256). The agent's own restart after an update now waits for the old process and retries the start, instead of a single try that could leave the service stopped.
