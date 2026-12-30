@@ -1,3 +1,7 @@
+## v1.8.35 (Windows server)
+
+1.8.35 (agent 0.5.64, migration 0253): console templates - ten ways to arrange the console (Classic stays the default; Technician workspace, Top menu, Rail and section menu, Operations wall (NOC), Friendly and roomy, Compact technician, Manager summary, App launcher, Split operations). An admin picks the organization's in Settings > Branding; each person can pick their own in the profile menu. Agent health: a laptop waking from sleep is no longer reported as 'can't reach the server', a computer leaves the banner as soon as its agent connects again, and the error lists every server address tried (private, public, installed). The console's top bar is solid (page titles no longer show through).
+
 ## v1.8.34 (Windows server)
 
 1.8.34 (server only, agent stays 0.5.63, migration 0252): console redesign - a new sidebar with names (groups open one at a time, collapse to icons), a tiles home page (fleet health, patching, vulnerabilities, threats, devices online, app updates, open tickets, devices by system), 12 colour themes plus your own colours (Settings > Branding, with readability checks), and Light / Dark / Match computer per person. Every page follows the chosen colours and dark mode. Existing servers keep the default Brand Navy look until an admin picks another theme.

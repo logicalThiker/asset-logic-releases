@@ -2,15 +2,15 @@
   "version": "1.4.9",
   "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
   "windows_native": {
-    "version": "1.8.34",
-    "url": "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.34/asset-logic-server-setup-1.8.34.exe",
-    "sha256": "676852cf17b657cd5643f6e16a168c2f08d0d410bdd5c38cd93203ec5311e424",
-    "size": 295423350,
-    "signature": "VrA72kM+SACYr5iduxf5TiCFw9yQC6hzCb14Jiup8TBtMakT4SsDL1B+cg+364uKwx221go+arTPQsAEdslkBQ==",
-    "expires_at": "2027-02-28T08:19:05Z",
-    "freshness_signature": "Vn/MfZI/t9hPe02+oH6rtoRW9ym994mRueABCsbDNceqDuSe1+flmv5quS56dB7ZKu4QWn3MpRKxc2H1TpDMDQ==",
+    "version": "1.8.35",
+    "url": "https://github.com/logicalThiker/asset-logic-releases/releases/download/server-windows-v1.8.35/asset-logic-server-setup-1.8.35.exe",
+    "sha256": "3672fd62e9e4a63cf5d8ab3c150f10ba29e5e82ac13a77d3f4802f117077912b",
+    "size": 295471700,
+    "signature": "o/f0bcj9/vMw6JxPFqIsoM3zxqZPx80KeoeUSGHkGPqn2intS+cV45yFpOO4vqmLpKt/SlxNNuSCWbWDri3ABA==",
+    "expires_at": "2027-02-28T10:20:38Z",
+    "freshness_signature": "ernfq6bDFv1rnlDLehU1OEgIDIE78ZvGpw/vFYeBsY3Zk1W1t+IRkb2WrG+xCCXFsm6fmPvgMMieK/INKSpoBw==",
     "rollout_percent": 100,
     "release_notes_url": "https://github.com/logicalThiker/asset-logic-releases/blob/main/CHANGELOG.md",
-    "published_at": "2026-12-30T08:19:06Z"
+    "published_at": "2026-12-30T10:20:39Z"
   }
 }
